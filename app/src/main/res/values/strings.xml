@@ -1,0 +1,28 @@
+
+<resources>
+    <!-- Nome do aplicativo -->
+    <string name="app_name">WeatherViewer</string>
+
+    <!-- API Agent Weather do professor -->
+    <string name="api_key">AgentWeather2024_a8f3b9c1d7e2f5g6h4i9j0k1l2m3n4o5p6</string>
+    <string name="web_service_url">http://agent-weathermap-env-env.eba-6pzgqekp.us-east-2.elasticbeanstalk.com/api/weather</string>
+
+    <!-- Mensagens de erro -->
+    <string name="invalid_city">Por favor, digite o nome de uma cidade</string>
+    <string name="invalid_url">Erro ao criar URL da requisição</string>
+    <string name="read_error">Erro ao ler dados do servidor</string>
+    <string name="connect_error">Erro de conexão com o servidor</string>
+    <string name="error_fetching_data">Erro ao buscar dados da previsão do tempo</string>
+    <string name="json_error">Erro ao processar dados recebidos</string>
+
+    <!-- Textos da interface -->
+    <string name="hint_text">Digite: Cidade, Estado, País (ex: Passos, MG, BR)</string>
+    <string name="fab_desc">Buscar previsão do tempo</string>
+    <string name="weather_condition_image">Ícone da condição climática</string>
+
+    <!-- Formatação de dados climáticos -->
+    <string name="high_temp">Máxima: %s</string>
+    <string name="low_temp">Mínima: %s</string>
+    <string name="day_description">%1$s: %2$s</string>
+    <string name="humidity">Umidade: %s</string>
+</resources>
